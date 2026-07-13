@@ -1,0 +1,35 @@
+# Ignore temporary files
+temp/
+*.tmp
+documentation/~$*
+manuscript/~$*
+
+# Ignore log files
+*.log
+
+# Ignore macOS .DS_Store files
+
+.DS_Store
+
+# RStudio specific files
+.Rproj.user/
+.Rproj
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Data folder
+data/*.dta
+data/*.rds
+data/RSS/*.rds
+
+# Results files
+results/*.jpg
+#results/
+results/*.csv
+results/*.png
+results/*.pdf
+
+#stata files 
+applied_analysis/*.DO.stswp
