@@ -1007,7 +1007,7 @@ fp_data <- tibble(
     oxy_fmt = sprintf("%.1f\n(%.1f, %.1f)", oxy_ir, oxy_lo, oxy_hi),
     ird_fmt = sprintf("%.1f\n(%.1f, %.1f)", ird,    ird_lo, ird_hi),
     nnh_fmt = case_when(ird < 0 ~ "-\n",
-                        TRUE ~ sprintf("%.0f\n", 1/(ird/1000*4)) # calculate NNH per 4 day course of treatment
+                        TRUE ~ sprintf("%.0f\n", 1/(ird/1000*3)) # calculate NNH per 3 day course of treatment
   ))
 
 y_range  <- c(0.3, max(fp_data$row_y) + 1.8)
